@@ -97,8 +97,7 @@ Note: every engine also ships its own official, engine-specific client (e.g. Cam
 
 *Understand, analyse and improve BPMN processes with AI- and MCP-based tooling.*
 
-- [bpmn-iq](https://github.com/Miragon/bpmn-iq) - AI-first analytics for BPMN models, exposed via MCP for LLM-driven analysis.
-- [miragon-ai](https://github.com/Miragon/miragon-ai) - Process analytics and operations for Camunda 7-based engines over the Model Context Protocol.
+- [Pulse](https://github.com/Miragon/pulse) - Operate and analyse Camunda 7, Camunda 8, CIB seven and Operaton engines from AI chats (via MCP), the terminal and VS Code.
 - [operaton-mcp](https://github.com/operaton/operaton-mcp) - MCP server for Operaton.
 
 ## Presentation Tooling
